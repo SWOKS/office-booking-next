@@ -32,7 +32,7 @@ export type Booking = {
 };
 
 export type Credentials = { username: string; password: string };
-export type RegistrationInput = Credentials & { email: string };
+type RegistrationInput = Credentials & { email: string };
 export type BookingInput = { roomId: number; date: string; startTime: string; endTime: string };
 
 export class ApiError extends Error {

@@ -1,6 +1,6 @@
 import { ApiError, postJSON, readError, readJSON, type Credentials, type User } from "./api.ts";
 
-export type AuthUser = User & { accessToken: string };
+type AuthUser = User & { accessToken: string };
 
 type AuthState =
   | { status: "checking" }
@@ -8,7 +8,7 @@ type AuthState =
   | { status: "signedIn"; user: AuthUser }
   | { status: "error"; message: string };
 
-export function isAuthUser(value: unknown): value is AuthUser {
+function isAuthUser(value: unknown): value is AuthUser {
   if (typeof value !== "object" || value === null) return false;
   const user = value as Record<string, unknown>;
   return (

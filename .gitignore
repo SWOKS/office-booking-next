@@ -11,9 +11,6 @@ coverage/
 .local/
 .officebook/
 
-autotests/target/
-autotests/allure-results/
-
 .DS_Store
 Thumbs.db
 .vscode/

@@ -44,8 +44,8 @@ export type ApiError = {
   code?: 'AUTH_REQUIRED' | 'ACCESS_TOKEN_EXPIRED';
 };
 
-export type LoginInput = { username: string; password: string };
-export type RegisterInput = LoginInput & { email: string };
+type LoginInput = { username: string; password: string };
+type RegisterInput = LoginInput & { email: string };
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
